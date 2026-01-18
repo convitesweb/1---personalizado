@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="invite">
+        <div class="invite__card">
+            <div class="invite__title">
+                <img src="imagens/titulo.png" alt="Convite especial">
+            </div>
+            <div class="invite__hero">
+                <img src="imagens/principal.png" alt="Pocoyo com chá" class="invite__image">
+            </div>
+            <p class="invite__message">
+                Seja bem-vindo a minha festinha, porque agora você é meu convidado especial.
+            </p>
+            <div class="invite__kpis">
+                <div class="kpi kpi--one">
+                    <img src="imagens/data.png" alt="Data da festa">
+                </div>
+                <div class="kpi kpi--two">
+                    <img src="imagens/hora.png" alt="Horário da festa">
+                </div>
+                <div class="kpi kpi--three">
+                    <img src="imagens/local.png" alt="Local da festa">
+                </div>
+            </div>
+            <div class="invite__actions">
+                <button class="invite__button invite__button--confirm" type="button">Confirmar</button>
+                <button class="invite__button invite__button--info" type="button">Informações</button>
+                <button class="invite__button invite__button--curious" type="button">Curiosidade</button>
+            </div>
+            <div class="invite__countdown" aria-live="polite">
+                <div class="countdown__item">
+                    <span id="countdown-days">00</span>
+                    <small>dias</small>
+                </div>
+                <div class="countdown__item">
+                    <span id="countdown-hours">00</span>
+                    <small>horas</small>
+                </div>
+                <div class="countdown__item">
+                    <span id="countdown-minutes">00</span>
+                    <small>min</small>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div class="pocoyo-floaters" aria-hidden="true">
+        <img src="imagens/pocoyo.png" alt="" class="pocoyo-floater pocoyo-floater--1">
+        <img src="imagens/pocoyo.png" alt="" class="pocoyo-floater pocoyo-floater--2">
+        <img src="imagens/pocoyo.png" alt="" class="pocoyo-floater pocoyo-floater--3">
+        <img src="imagens/pocoyo.png" alt="" class="pocoyo-floater pocoyo-floater--4">
+        <img src="imagens/pocoyo.png" alt="" class="pocoyo-floater pocoyo-floater--5">
+    </div>
+    <!-- <div class="invite__grass" aria-hidden="true">
+        <img src="imagens/grama.png" alt="">
+    </div> -->
+    <button class="audio-btn" type="button" aria-label="Tocar/Pausar música">
+        <span class="audio-btn__icon">🔊</span>
+    </button>
+    <audio id="bg-music" loop>
+        <source src="imagens/musica.mp3" type="audio/mpeg">
+    </audio>
+    <script src="script.js"></script>
+</body>
+</html>
